@@ -1,0 +1,17 @@
+{
+  "keterangan": "Pemetaan product_type dataset Coffee Shop Sales (Maven Roasters) ke menu Kosan Mantan Coffee. Produk yang tidak tercantum tidak diimpor.",
+  "menu": {
+    "Barista Espresso": "Kopi Kenangan Mantan (Signature)",
+    "Gourmet brewed coffee": "Americano / Long Black",
+    "Drip coffee": "Flavour Americano",
+    "Brewed herbal tea": "Jiwa Mantan Pisang",
+    "Organic brewed coffee": "V60 Single Origin Nusantara",
+    "Premium brewed coffee": "Japanese Iced Coffee",
+    "Brewed Chai tea": "Caramel Macchiato Velvet",
+    "Hot chocolate": "Dark Choco Hazelnut",
+    "Brewed Green tea": "Mariposa",
+    "Scone": "Tahu Aci",
+    "Biscotti": "Tahu Bakso",
+    "Pastry": "Churros"
+  }
+}
